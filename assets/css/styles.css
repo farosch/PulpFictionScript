@@ -1,31 +1,31 @@
 @font-face {
 	font-family:		'aachenbold';
-	src:				url('/files/fint/aachen_bold-webfont.woff2') format('woff2'),
-						url('/files/fint/aachen_bold-webfont.woff') format('woff');
+	src:				url('../fonts/aachen_bold-webfont.woff2') format('woff2'),
+						url('../fonts/aachen_bold-webfont.woff') format('woff');
 	font-weight:		normal;
 	font-style:			normal;
 }
 
 @font-face {
 	font-family:		'busoramaregular';
-	src:				url('/files/fint/busorama-webfont.woff2') format('woff2'),
-						url('/files/fint/busorama-webfont.woff') format('woff');
+	src:				url('../fonts/busorama-webfont.woff2') format('woff2'),
+						url('../fonts/busorama-webfont.woff') format('woff');
 	font-weight:		normal;
 	font-style:			normal;
 }
 
 @font-face {
 	font-family:		'ag_benguiat_cyr-boldbold';
-	src:				url('/files/fint/benguiat_cyr_bold-webfont.woff2') format('woff2'),
-						url('/files/fint/benguiat_cyr_bold-webfont.woff') format('woff');
+	src:				url('../fonts/benguiat_cyr_bold-webfont.woff2') format('woff2'),
+						url('../fonts/benguiat_cyr_bold-webfont.woff') format('woff');
 	font-weight:		normal;
 	font-style:			normal;
 }
 
 @font-face {
 	font-family:		'benguiatnormal';
-	src:				url('/files/fint/benguiat_normal-webfont.woff2') format('woff2'),
-						url('/files/fint/benguiat_normal-webfont.woff') format('woff');
+	src:				url('../fonts/benguiat_normal-webfont.woff2') format('woff2'),
+						url('../fonts/benguiat_normal-webfont.woff') format('woff');
 	font-weight:		normal;
 	font-style:			normal;
 }
