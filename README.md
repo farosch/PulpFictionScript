@@ -2,6 +2,8 @@
 
 A standalone HTML version of the screenplay for "Pulp Fiction" by Quentin Tarantino.
 
+![screenshot](assets/images/preview.png)
+
 ## Structure
 
 - `index.html` contains the screenplay markup.
@@ -11,5 +13,3 @@ A standalone HTML version of the screenplay for "Pulp Fiction" by Quentin Tarant
 - `script/Pulp_Fiction_Script.txt` contains the plain-text screenplay.
 
 Open `index.html` directly in a browser, or serve the project from any static HTTP server.
-
-![screenshot](assets/images/preview.png)
