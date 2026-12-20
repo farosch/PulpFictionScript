@@ -185,8 +185,8 @@
                                      YOUNG MAN
                          I don't wanna kill anybody either. 
                          But they'll probably put us in a 
-                         situation where it's us of them. And 
-                         if it's not the gooks, it these old 
+                         situation where it's us or them. And
+                         if it's not the gooks, it's these old
                          Jews who've owned the store for 
                          fifteen fuckin' generations. Ya got 
                          Grandpa Irving sittin' behind the 
@@ -235,7 +235,7 @@
                          them. Restaurants, on the other hand, 
                          you catch with their pants down. 
                          They're not expecting to get robbed, 
-                         or not as expecting.
+                         or at least not expecting it.
 
                                      YOUNG WOMAN
                               (taking to idea)
@@ -305,7 +305,7 @@
                She sees all the PATRONS eating, lost in conversations. The 
                tired WAITRESS, taking orders. The BUSBOYS going through the 
                motions, collecting dishes. The MANAGER complaining to the 
-               COOK about something. A smiles breaks out on the Young Woman's 
+               COOK about something. A smile breaks out on the Young Woman's
                face.
 
                                      YOUNG WOMAN
@@ -388,7 +388,7 @@
                          It's legal to carry it, which doesn't 
                          really matter 'cause - get a load of 
                          this - if the cops stop you, it's 
-                         illegal for this to search you. 
+                         illegal for them to search you.
                          Searching you is a right that the 
                          cops in Amsterdam don't have.
 
@@ -419,7 +419,7 @@
                          in a paper cup either. They give you 
                          a glass of beer, like in a bar. In 
                          Paris, you can buy beer at 
-                         MacDonald's. Also, you know what 
+                         McDonald's. Also, you know what
                          they call a Quarter Pounder with 
                          Cheese in Paris?
 
@@ -881,7 +881,7 @@
                          We're associates of your business 
                          partner Marsellus Wallace, you 
                          remember your business partner 
-                         dont'ya?
+                         don't ya?
 
                No answer.
 
@@ -896,7 +896,7 @@
                                      JULES
                          I thought so. Well, you remember 
                          your business partner Marsellus 
-                         Wallace, dont'ya Brett?
+                         Wallace, don't ya Brett?
 
                                      BRETT
                          I remember him.
@@ -919,7 +919,7 @@
 
                                      JULES
                          No, I mean where did you get'em?
-                         MacDonald's, Wendy's, Jack-in-the-
+                         McDonald's, Wendy's, Jack-in-the-
                          Box, where?
 
                                      BRETT
@@ -946,7 +946,7 @@
                                      BRETT
                          Yeah.
 
-               Jules grabs the burger and take a bite of it.
+               Jules grabs the burger and takes a bite of it.
 
                                      JULES
                          Uuummmm, that's a tasty burger.
@@ -3419,7 +3419,7 @@
                          His ass. Five long years, he wore 
                          this watch up his ass. Then when he 
                          died of dysentery, he gave me the 
-                         watch. I hid with uncomfortable hunk 
+                         watch. I hid this uncomfortable hunk
                          of metal up my ass for two years. 
                          Then, after seven years, I was sent 
                          home to my family. And now, little 
@@ -3742,7 +3742,7 @@
 
                                      ESMERALDA
                          The name is Spanish, but I'm 
-                         Columbian.
+                         Colombian.
 
                                      BUTCH
                          It's a very pretty name.
@@ -5237,7 +5237,7 @@
                way with Marsellus.
 
                Butch decides for the life of him, he can't leave anybody in 
-               a situation like that. Se he begins rooting around the 
+               a situation like that. So he begins rooting around the
                pawnshop for a weapon to bash those hillbillies' heads in 
                with.
 
@@ -6078,7 +6078,7 @@
                          hospital. She'll be comin' home in 
                          less than an hour and a half. Make 
                          your phone calls, talk to your people, 
-                         than get the fuck out of my house.
+                         then get the fuck out of my house.
 
                                      JULES
                          That's all we want. We don't wanna 
@@ -6287,7 +6287,7 @@
                                      THE WOLF
                          Lotsa cream, lotsa sugar.
 
-               Jimmie exists. The Wolf continues his examination.
+               Jimmie exits. The Wolf continues his examination.
 
                                      THE WOLF
                          About the car, is there anything I 
@@ -6686,7 +6686,7 @@
                INT. JIMMIE'S GARAGE - MORNING
 
                The garbage bag is tossed in the car trunk on top of Marvin. 
-               The Wolf SLAMS is closed.
+               The Wolf SLAMS it closed.
 
                                      THE WOLF
                          Gentlemen, let's get our rules of 
