@@ -1,0 +1,94 @@
+@font-face {
+	font-family:		'aachenbold';
+	src:				url('/files/fint/aachen_bold-webfont.woff2') format('woff2'),
+						url('/files/fint/aachen_bold-webfont.woff') format('woff');
+	font-weight:		normal;
+	font-style:			normal;
+}
+
+@font-face {
+	font-family:		'busoramaregular';
+	src:				url('/files/fint/busorama-webfont.woff2') format('woff2'),
+						url('/files/fint/busorama-webfont.woff') format('woff');
+	font-weight:		normal;
+	font-style:			normal;
+}
+
+@font-face {
+	font-family:		'ag_benguiat_cyr-boldbold';
+	src:				url('/files/fint/benguiat_cyr_bold-webfont.woff2') format('woff2'),
+						url('/files/fint/benguiat_cyr_bold-webfont.woff') format('woff');
+	font-weight:		normal;
+	font-style:			normal;
+}
+
+@font-face {
+	font-family:		'benguiatnormal';
+	src:				url('/files/fint/benguiat_normal-webfont.woff2') format('woff2'),
+						url('/files/fint/benguiat_normal-webfont.woff') format('woff');
+	font-weight:		normal;
+	font-style:			normal;
+}
+
+body {
+	background-color:	rgb(148, 0, 0);
+	font-family:		"benguiatnormal", Courier, monospace;
+	font-size:			100%;
+	color:				rgb(255, 225, 0);
+	margin:				0;
+	padding:			0;
+}
+
+.title{
+	text-align:			center;
+	font-family:		"aachenbold", Courier, monospace;
+	font-size:			300%;
+	font-weight:		bold;
+}
+
+.heading{
+	text-align:			center;
+	font-family:		"busoramaregular", Courier, monospace;
+	font-size:			150%;
+	font-weight:		bold;
+}
+
+.actor{
+	text-align:			center;
+	font-family:		"ag_benguiat_cyr-boldbold", Courier, monospace;
+	font-weight:		bold;
+	margin-top:			15px;
+}
+
+.spoken{
+	text-align:			justify;
+	margin-left:		20px;
+	margin-right:		20px;
+}
+
+.scene{
+	text-align:			center;
+	font-style:			italic;
+}
+
+.text{
+	text-align:			justify;
+	margin-top:			15px;
+}
+
+.annotation{
+	text-align:			right;
+	font-style:			italic;
+	margin-top:			15px;
+}
+
+.location{
+	text-align:			left;
+	font-weight:		bold;
+	margin-top:			15px;
+}
+
+p {
+	margin:				0;
+	padding:			0;
+}
